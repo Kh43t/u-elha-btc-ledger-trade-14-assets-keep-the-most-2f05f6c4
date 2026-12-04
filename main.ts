@@ -16,7 +16,7 @@
 //     (12h) mean return not below -150 bps (regime not down). Buy 33% of total
 //     holdings (capped by what the BTC balance can afford, with an 8% safety
 //     haircut, so a buy is never rejected for insufficient BTC).
-//   - Exit: a trailing stop of 300 bps below the asset's peak since entry, or
+//   - Exit: a trailing stop of 350 bps below the asset's peak since entry, or
 //     the basket's 48-step mean return falling below -150 bps. Sell 100%.
 //   - Portfolio guard: if total holdings fall 200 bps below their running peak,
 //     sell everything. The peak is sticky (never reset), so after a guard exit
@@ -47,7 +47,7 @@ const REG_T = 0n; // regime "up" above this basket return (bps)
 const EXIT_REG_T = 150n; // regime "down" below -this basket return (bps)
 const ENTRY_N = 8; // breakout window, steps (2h)
 const ENTRY_T = 100n; // breakout threshold (bps)
-const STOP_BPS = 300n; // trailing stop below the peak since entry (bps)
+const STOP_BPS = 350n; // trailing stop below the peak since entry (bps)
 const PCT1 = 33n; // probe buy, percent of total holdings
 const BASKET_MIN = 2; // assets that must break out together
 const COOLDOWN = 8; // steps to wait after an exit before re-entering

@@ -29,7 +29,7 @@ The practice window (1–4 Dec 2026, 288 steps) is the evidence:
   (12h) mean return not below −150 bps (regime not down). Buy 33% of total
   holdings, capped by what the BTC balance can afford with an 8% safety
   haircut, so a buy is never rejected for insufficient BTC.
-- **Exit.** Trailing stop of 300 bps below the asset's peak since entry, or
+- **Exit.** Trailing stop of 350 bps below the asset's peak since entry, or
   the basket's 48-step mean return falling below −150 bps. Sell 100%.
 - **Portfolio guard.** If total holdings fall 200 bps below their running
   peak, sell everything. The peak is sticky (never reset): after a guard
@@ -51,7 +51,7 @@ The practice window (1–4 Dec 2026, 288 steps) is the evidence:
 
 | Window | Score | Final BTC | Worst DD | Trades |
 |---|---|---|---|---|
-| Practice (1–4 Dec) | **1.0499** | 1.0703 | 1.90% | 5 |
+| Practice (1–4 Dec) | **1.0576** | 1.0783 | 1.91% | 3 |
 | Practice reversed (downtrend) | 0.9786 | 0.9932 | 1.47% | 2 |
 | Flat / steady −8% / steady +8% synthetic | ~0.997 | ~0.999 | ~0.13% | 2 |
 | 50 centred block-bootstrap windows | mean 0.9707, p10 0.9576, min 0.9502 | — | — | ~7 |
